@@ -19,6 +19,20 @@ Leadership lacked a structured framework to evaluate customer lifetime value or 
 
 ---
 
+## 📊 Dashboard Preview
+
+### Page 1: Business Overview (Revenue & Customer Bookmark Views)
+| Revenue View | Customer View |
+| :---: | :---: |
+| ![Business Overview - Revenue](assets/page1_revenue.png) | ![Business Overview - Customer](assets/page1_customer.png) |
+
+### Page 2: RFM Segmentation & Churn Analysis (Country & Segment Bookmark Views)
+| Country Breakdown | Segment Breakdown |
+| :---: | :---: |
+| ![RFM Analysis - Country](assets/page2_country.png) | ![RFM Analysis - Segment](assets/page2_segment.png) |
+
+---
+
 ## 📊 Key Analytical Findings
 
 * **Revenue Concentration (Pareto Effect):** **Champions** (~22% of the customer base) generate roughly **68% of total revenue ($17M overall)**, demonstrating a strong 80/20 value concentration.
@@ -199,26 +213,3 @@ AVERAGEX(
 | **Lost** | Long inactive, low frequency (`R ≤ 2, F ≤ 2`) | Suppress from high-cost paid retargeting; include only in low-cost seasonal clearance blasts. |
 
 ---
-
-## 📁 Suggested Repository Structure
-
-```text
-├── 01_sql/
-│   └── data_cleaning_and_consolidation.sql
-├── 02_python/
-│   └── IKEA_RFM_Segmentation.ipynb
-├── 03_powerbi/
-│   └── IKEA_Customer_RFM_Dashboard.pbix
-├── assets/
-│   ├── dashboard_home.png
-│   ├── dashboard_overview.png
-│   └── dashboard_rfm.png
-└── README.md
-```
-
-## 🚀 How to Reproduce
-
-1. Download the **Online Retail II** dataset from the UCI Machine Learning Repository.
-2. Execute the cleaning script in `01_sql/` to consolidate sheets, parse mixed dates, and export `RetailCleaned.csv`.
-3. Run `02_python/IKEA_RFM_Segmentation.ipynb` to filter valid transactions, calculate RFM scores, and generate `EcommerceDashboardData.xlsx`.
-4. Open `03_powerbi/IKEA_Customer_RFM_Dashboard.pbix` in Power BI Desktop, update the data source path to your local `EcommerceDashboardData.xlsx`, and click **Refresh**.
