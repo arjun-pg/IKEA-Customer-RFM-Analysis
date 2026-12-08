@@ -200,16 +200,3 @@ AVERAGEX(
    * **Churn Trend Visuals:** Monthly and quarterly tracking of `Churned %` over time.
 
 ---
-
-## 💡 Recommended Business Actions by Segment
-
-| Segment | Customer Profile | Recommended Action |
-| :--- | :--- | :--- |
-| **Champions** | High R, F, M (`R ≥ 4, F ≥ 4, M ≥ 4`) | Enroll in VIP early-access previews, tiered loyalty perks, and referral incentives. |
-| **Loyal** | Consistent repeat buyers (`R ≥ 3, F ≥ 3`) | Cross-sell complementary home & gifting categories to increase Average Order Value. |
-| **At Risk** | Formerly frequent buyers going quiet (`R ≤ 2, F ≥ 3`) | Trigger automated win-back campaigns with personalized restock reminders or time-bound offers before 90-day churn hits. |
-| **New** | Recent first-time/low-frequency buyers (`R ≥ 4, F ≤ 2`) | Launch a 30-day post-purchase onboarding sequence focused on driving a second order. |
-| **Needs Attention** | Moderate recency, low frequency (`R = 3, F ≤ 2`) | Send seasonal Q4 gift guides and curated product bundles to re-ignite engagement. |
-| **Lost** | Long inactive, low frequency (`R ≤ 2, F ≤ 2`) | Suppress from high-cost paid retargeting; include only in low-cost seasonal clearance blasts. |
-
----
